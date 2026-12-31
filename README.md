@@ -48,7 +48,7 @@ Lumina is a lightweight desktop browser for Windows with a glass-style interface
 - **Single instance** — if Lumina is already running, links are handed over to the existing window instead of launching a second browser.
 - **Command line** — `Lumina.exe "<url>"` opens `http(s)://`, `www.` and local `.html` files.
 - **Start with Windows** — optional autostart on sign-in.
-- **System tray** — closing the window keeps Lumina in the tray (can be disabled); optional launch minimized to tray.
+- **System tray** — closing the window keeps Lumina in the tray; right-click the tray icon to hide or reopen the window or quit (can be disabled); optional launch minimized to tray.
 - **WebView2 check** — on startup Lumina verifies that Microsoft Edge WebView2 Runtime is installed and explains how to get it if not.
 - **Session restore** — reopens tabs from the previous session on startup (settings and incognito tabs are never restored).
 - **New version notifications** — automatic daily check on GitHub; banner in the menu, popup toast, dot on the menu button, or muted; the “What’s new” page shows the release notes.
@@ -143,7 +143,7 @@ Lumina — лёгкий десктопный браузер для Windows со 
 - **Один экземпляр** — если Lumina уже запущена, ссылка передаётся в существующее окно, а не открывается второй браузер.
 - **Командная строка** — `Lumina.exe "<ссылка>"` открывает `http(s)://`, адреса с `www.` и локальные файлы `.html`.
 - **Запуск при старте Windows** — автоматический запуск при входе в систему.
-- **Системный трей** — закрытие окна оставляет Lumina в трее (можно отключить); есть запуск свёрнутой в трей.
+- **Системный трей** — закрытие окна оставляет Lumina в трее; правый клик по значку в трее позволяет скрыть или открыть окно либо выйти (можно отключить); есть запуск свёрнутой в трей.
 - **Проверка WebView2** — при запуске Lumina проверяет наличие Microsoft Edge WebView2 Runtime и подсказывает, как его установить, если его нет.
 - **Восстановление вкладок** — при запуске открываются вкладки прошлой сессии (вкладки настроек и инкогнито не восстанавливаются).
 - **Уведомления о новой версии** — автоматическая проверка на GitHub раз в сутки; баннер в меню, всплывающее уведомление, точка на кнопке меню или без уведомлений; страница «Что нового» показывает список изменений.
