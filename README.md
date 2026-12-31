@@ -20,22 +20,20 @@ Lumina is a lightweight desktop browser for Windows with a glass-style interface
 - **Animations control** — disable interface animations, the launch splash and cursor glare for maximum performance.
 
 #### Browsing
-- **Tabs** — create, close, switch, search across open tabs (`Ctrl+Shift+A`), incognito tabs (`Ctrl+Shift+N`).
+- **Tabs** — create, close, switch, search across open tabs (`Ctrl+Shift+A`), incognito tabs (`Ctrl+Shift+N`); drag and drop to reorder, pin important tabs, and background tabs go to sleep automatically to save memory.
 - **Incognito** — history, cookies and passwords of an incognito tab are not saved.
 - **Address bar** — search or URL, suggestions from history and bookmarks.
 - **Navigation** — back, forward, reload, page zoom (`Ctrl+ + / - / 0`), find on page (`Ctrl+F`).
 - **Reader mode** — clean reading view with adjustable font size (`Ctrl+Shift+R`).
-- **Page translation** — opens a translated copy of the page in a new tab (Russian / English).
-- **Quick actions** — zoom controls and page tools from the menu.
 - **Video resume** — remembers the playback position and offers to continue videos from where you stopped.
 - **YouTube / HTML5 fullscreen** — pressing `F` or the fullscreen button expands the whole Lumina window and hides the toolbar, restoring the maximized window on exit.
 - **Ad blocking** — built-in content blocker, toggleable from the menu.
-- **Downloads** — download tracking, history panel, file notifications and "show in folder".
+- **Downloads** — download tracking, history panel with progress, open file, show in folder, cancel and retry.
 - **History** — searchable history panel and history clearing.
 - **Bookmarks** — star button (`Ctrl+D`), bar and panel, clear bookmarks.
 
 #### Privacy and security
-- **Password manager** — save and autofill logins and passwords; storage is encrypted with Windows DPAPI (`passwords.json`), disabled in incognito.
+- **Password manager** — save and autofill logins and passwords, built-in strong password generator, strength check and warnings about weak or reused passwords; storage is encrypted with Windows DPAPI (`passwords.json`), disabled in incognito.
 - **Cookie manager** — view, search, add, delete and import cookies, including `cookies.txt` (Netscape) and JSON.
 - **Data import** — bookmarks, history and cookies from Chrome, Edge, Yandex, Opera, Brave, Vivaldi, Chromium and Firefox.
 - **Data export** — bookmarks (HTML + JSON), history (JSON) and cookies (JSON) to the `Lumina Export` folder in Downloads.
@@ -50,8 +48,10 @@ Lumina is a lightweight desktop browser for Windows with a glass-style interface
 - **Single instance** — if Lumina is already running, links are handed over to the existing window instead of launching a second browser.
 - **Command line** — `Lumina.exe "<url>"` opens `http(s)://`, `www.` and local `.html` files.
 - **Start with Windows** — optional autostart on sign-in.
+- **System tray** — closing the window keeps Lumina in the tray (can be disabled); optional launch minimized to tray.
+- **WebView2 check** — on startup Lumina verifies that Microsoft Edge WebView2 Runtime is installed and explains how to get it if not.
 - **Session restore** — reopens tabs from the previous session on startup (settings and incognito tabs are never restored).
-- **New version notifications** — banner in the menu, popup toast, dot on the menu button, or muted.
+- **New version notifications** — automatic daily check on GitHub; banner in the menu, popup toast, dot on the menu button, or muted; the “What’s new” page shows the release notes.
 - **Refreshing start page** — custom greeting, search engine choice and 12/24-hour clock.
 
 #### Keyboard shortcuts
@@ -115,22 +115,20 @@ Lumina — лёгкий десктопный браузер для Windows со 
 - **Настройка анимаций** — можно отключить анимации интерфейса, анимацию запуска окна и блики за курсором для максимальной производительности.
 
 #### Просмотр сайтов
-- **Вкладки** — создание, закрытие, переключение, поиск среди открытых вкладок (`Ctrl+Shift+A`), вкладки инкогнито (`Ctrl+Shift+N`).
+- **Вкладки** — создание, закрытие, переключение, поиск среди открытых вкладок (`Ctrl+Shift+A`), вкладки инкогнито (`Ctrl+Shift+N`); перетаскивание для смены порядка, закрепление важных вкладок, а фоновые вкладки автоматически засыпают для экономии памяти.
 - **Инкогнито** — история, Cookie и пароли вкладок инкогнито не сохраняются.
 - **Адресная строка** — поиск или адрес сайта, подсказки из истории и закладок.
 - **Навигация** — назад, вперёд, обновление страницы, масштаб (`Ctrl+ + / - / 0`), поиск по странице (`Ctrl+F`).
 - **Режим чтения** — чистый вид статьи с настраиваемым размером шрифта (`Ctrl+Shift+R`).
-- **Перевод страниц** — открывает переведённую копию страницы в новой вкладке (русский / английский).
-- **Быстрые действия** — управление масштабом и инструменты страницы в меню.
 - **Продолжение видео** — запоминает позицию просмотра и предлагает досмотреть видео с того же места.
 - **Полноэкранный режим YouTube / HTML5** — клавиша `F` или кнопка полного экрана разворачивает всё окно Lumina на весь экран и скрывает панель, а при выходе возвращает развёрнутое окно.
 - **Блокировка рекламы** — встроенный блокировщик контента, включается из меню.
-- **Загрузки** — отслеживание скачиваний, панель загрузок, уведомления о готовых файлах и «показать в папке».
+- **Загрузки** — отслеживание скачиваний, панель загрузок с прогрессом, открытие файла, «показать в папке», отмена и повтор.
 - **История** — поиск по истории и очистка истории.
 - **Закладки** — добавление звёздочкой (`Ctrl+D`), панель закладок, поиск и очистка закладок.
 
 #### Приватность и безопасность
-- **Менеджер паролей** — сохранение и автозаполнение логинов и паролей; хранение шифруется средствами Windows DPAPI (`passwords.json`), в инкогнито отключено.
+- **Менеджер паролей** — сохранение и автозаполнение логинов и паролей, встроенный генератор надёжных паролей, проверка стойкости и предупреждения о простых или повторяющихся паролях; хранение шифруется средствами Windows DPAPI (`passwords.json`), в инкогнито отключено.
 - **Менеджер Cookie** — просмотр, поиск, добавление, удаление и импорт Cookie, включая `cookies.txt` (формат Netscape) и JSON.
 - **Импорт данных** — закладки, история и Cookie из Chrome, Edge, Яндекса, Opera, Brave, Vivaldi, Chromium и Firefox.
 - **Экспорт данных** — закладки (HTML + JSON), история (JSON) и Cookie (JSON) в папку `Lumina Export` в «Загрузках».
@@ -145,8 +143,10 @@ Lumina — лёгкий десктопный браузер для Windows со 
 - **Один экземпляр** — если Lumina уже запущена, ссылка передаётся в существующее окно, а не открывается второй браузер.
 - **Командная строка** — `Lumina.exe "<ссылка>"` открывает `http(s)://`, адреса с `www.` и локальные файлы `.html`.
 - **Запуск при старте Windows** — автоматический запуск при входе в систему.
+- **Системный трей** — закрытие окна оставляет Lumina в трее (можно отключить); есть запуск свёрнутой в трей.
+- **Проверка WebView2** — при запуске Lumina проверяет наличие Microsoft Edge WebView2 Runtime и подсказывает, как его установить, если его нет.
 - **Восстановление вкладок** — при запуске открываются вкладки прошлой сессии (вкладки настроек и инкогнито не восстанавливаются).
-- **Уведомления о новой версии** — баннер в меню, всплывающее уведомление, точка на кнопке меню или без уведомлений.
+- **Уведомления о новой версии** — автоматическая проверка на GitHub раз в сутки; баннер в меню, всплывающее уведомление, точка на кнопке меню или без уведомлений; страница «Что нового» показывает список изменений.
 - **Стартовая страница** — приветствие по имени, выбор поисковой системы, формат часов 12/24.
 
 #### Горячие клавиши
