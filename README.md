@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/razelol1337/Lumina/releases/tag/v1.0.0-beta">
+    <img src="banner.png" alt="Lumina — открытый бета-тест" width="100%">
+  </a>
+</p>
+
 # Lumina
 
 **English** | [Русский](#русский)
